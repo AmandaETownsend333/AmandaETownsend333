@@ -1,16 +1,25 @@
-## Hi there 👋
+# Howdy, I'm AmandaETownsend333 👋
 
-<!--
-**AmandaETownsend333/AmandaETownsend333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer. There is always a bug.
 
-Here are some ideas to get you started:
+> Minimal code, maximal vibes. | Hobbyist developer • Korean & Polish
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- web performance
+- debugging
+- Loves skiing
+- Collecting hobbies faster than time
+- 🎯 Interested in web performance and debugging
+- 🗣️ Conversational Catalan
+- 📍 Based in Lyon, France
+- 📚 Learning R and R
+- 🧪 Exploring side projects
+- 🔨 Building a local-first app
+- `C`
+- `Dart`
+- `Julia`
+- `JavaScript & Node.js`
+- `Go & PostgreSQL`
+- `Kotlin`
+- `Scala`
+
+_Cheers!_
